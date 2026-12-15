@@ -13,6 +13,7 @@ in [yandex-cloud/cloudapi](https://github.com/yandex-cloud/cloudapi).
 | --- | --- | --- | --- |
 | [rust](https://github.com/yc-sdk/rust) | Rust | [`yc-sdk`](https://crates.io/crates/yc-sdk), `yc-sdk-*` | 0.x, released weekly |
 | [js](https://github.com/yc-sdk/js) | Node.js (TypeScript) | `@yc-sdk/*` | in progress |
+| [php](https://github.com/yc-sdk/php) | PHP | `yc-sdk/yc-sdk` | in progress |
 
 Each SDK is a clean-room implementation, MIT licensed. This is an independent project, not an
 official Yandex Cloud product.
